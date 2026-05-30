@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: radial-gradient(circle at 50% 50%, #0d0d15 0%, #050508 100%);
+    min-height: 100vh;
+    font-family: 'Outfit', sans-serif;
+    color: #ffffff;
+    overflow-x: hidden;
+    position: relative;
+    padding-top: 20px;
+}
+
+/* Beautiful neon ambient glow in background */
+body::before {
+    content: '';
+    position: absolute;
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(99, 102, 241, 0.08) 0%, rgba(99, 102, 241, 0) 70%);
+    top: 10%;
+    left: 20%;
+    z-index: -1;
+    pointer-events: none;
+    filter: blur(50px);
+}
+
+body::after {
+    content: '';
+    position: absolute;
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(236, 72, 153, 0.06) 0%, rgba(236, 72, 153, 0) 70%);
+    bottom: 10%;
+    right: 20%;
+    z-index: -1;
+    pointer-events: none;
+    filter: blur(50px);
+}

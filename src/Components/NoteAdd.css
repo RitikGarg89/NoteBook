@@ -1,0 +1,127 @@
+.add-note-container {
+    font-family: 'Outfit', sans-serif;
+    width: 90%;
+    max-width: 600px;
+    margin: 40px auto;
+}
+
+.input-box {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(16px) saturate(120%);
+    -webkit-backdrop-filter: blur(16px) saturate(120%);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 24px;
+    padding: 32px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+    transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.input-box:hover {
+    border-color: rgba(255, 255, 255, 0.15);
+    box-shadow: 0 30px 60px rgba(99, 102, 241, 0.1), 0 20px 50px rgba(0, 0, 0, 0.45);
+    transform: translateY(-2px);
+}
+
+.title-input {
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 1.5rem;
+    font-weight: 600;
+    padding: 4px 0;
+    width: 100%;
+    transition: all 0.3s ease;
+}
+
+.title-input::placeholder {
+    color: rgba(255, 255, 255, 0.35);
+}
+
+.input-box hr {
+    border: none;
+    height: 1px;
+    background: rgba(255, 255, 255, 0.08);
+    margin: 4px 0;
+    transition: background 0.3s ease;
+}
+
+.description-input {
+    background: transparent;
+    border: none;
+    outline: none;
+    color: rgba(255, 255, 255, 0.85);
+    font-family: inherit;
+    font-size: 1rem;
+    line-height: 1.6;
+    resize: none;
+    min-height: 140px;
+    width: 100%;
+    padding: 4px 0;
+    transition: all 0.3s ease;
+}
+
+.description-input::placeholder {
+    color: rgba(255, 255, 255, 0.35);
+}
+
+/* Focused divider highlight */
+.title-input:focus ~ hr,
+.description-input:focus ~ hr {
+    background: linear-gradient(90deg, #6366f1, #ec4899);
+}
+
+.buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 10px;
+}
+
+.buttons button {
+    border: none;
+    border-radius: 12px;
+    padding: 12px 24px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    font-family: inherit;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.buttons .add {
+    background: linear-gradient(135deg, #6366f1 0%, #4f46e5 100%);
+    color: #ffffff;
+    box-shadow: 0 4px 12px rgba(99, 102, 241, 0.25);
+}
+
+.buttons .add:hover {
+    background: linear-gradient(135deg, #818cf8 0%, #6366f1 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(99, 102, 241, 0.4);
+}
+
+.buttons .add:active {
+    transform: translateY(0);
+    box-shadow: 0 3px 10px rgba(99, 102, 241, 0.25);
+}
+
+.buttons .cancel {
+    background: rgba(255, 255, 255, 0.05);
+    color: rgba(255, 255, 255, 0.7);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.buttons .cancel:hover {
+    background: rgba(255, 255, 255, 0.1);
+    color: #ffffff;
+    border-color: rgba(255, 255, 255, 0.15);
+}
+
+.buttons .cancel:active {
+    background: rgba(255, 255, 255, 0.05);
+}
